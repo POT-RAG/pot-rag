@@ -1,0 +1,16 @@
+{
+  "source": "LLaVA-NeXT/llava/model/llava_arch.py (original experimental source)",
+  "sha256": "c466d10695bc7834eb537857ee423fdde50cd43a567288f64fad780e5f505c11",
+  "functions": {
+    "Sinkhorn_v1": "066f37d13c950c31bdb91bb65a1f8c3129255dd2e63f9cbd54de46308cc8cec4",
+    "ota_merge_N_to_M_time": "8eb70b38455089f272a91e12ebd8d84899912e2fbde0d313a6673e613fe0d7cc",
+    "temporal_ota_merge": "42827cb5b3f3742c1addf9bfa82c9729ed604bc9a7790a3305dd2d9a26aa018f"
+  },
+  "adaptations": [
+    "Extracted pure PyTorch methods; no LLaVA import",
+    "Added self to nested temporal loop; exposed its fixed eps/max_iter/max_dt/sigma_t values",
+    "Added separate FP32 batching/validation/diagnostics wrapper; reference formulas unchanged"
+  ],
+  "license_file": "utils/AOT_LICENSE",
+  "packaging_note": "Pure PyTorch extraction retained unchanged. No external checkout is required at runtime."
+}

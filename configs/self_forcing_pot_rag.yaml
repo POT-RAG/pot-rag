@@ -1,0 +1,43 @@
+# self_forcing: pot_rag. Paths are relative to the repository root.
+# POT-RAG query construction using the existing OT fusion implementation.
+# keep_ratio controls the source-confidence quantile used by the existing implementation.
+denoising_step_list:
+- 1000
+- 750
+- 500
+- 250
+warp_denoising_step: true
+num_frame_per_block: 3
+model_name: Wan2.1-T2V-1.3B
+model_kwargs:
+  local_attn_size: 12
+  timestep_shift: 5.0
+  sink_size: 1
+  memory_size: 6
+  recent_exclude: 5
+  use_latentmem: true
+  compression_method: ae
+  ae_ckpt: checkpoints/ae_latent_mem.pt
+generator_ckpt: checkpoints/self_forcing.pt
+data_path: checkpoints/moviegenbench_128_refined.txt
+output_folder: outputs/self_forcing_pot_rag
+inference_iter: -1
+skip_existing: true
+num_output_frames: 120
+use_ema: true
+seed: 0
+num_samples: 1
+save_with_index: true
+global_sink: true
+context_noise: 0
+query_retrieval:
+  mode: aot_temporal
+  window: 4
+  anchor: first
+  eps: 0.1
+  max_iter: 100
+  keep_ratio: 0.3
+  scaling: 1.0
+  sigma_t: 1.5
+  max_dt: null
+  ot_dtype: float32

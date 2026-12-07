@@ -1,0 +1,17 @@
+POT-RAG source code
+
+The repository organization follows qiz1907/LongLive-RAG, revision 973884a3cd3ad4b314c3d4ab42274c52e7a0b22a.
+https://github.com/qiz1907/LongLive-RAG
+
+Inherited source comes from LongLive-RAG, Self-Forcing, NVIDIA LongLive,
+Alibaba Wan, FramePack, and the AOT/LLaVA-NeXT OT extraction. Existing copyright and
+SPDX notices have been retained. LICENSE is the upstream Apache-2.0 text.
+It does not replace per-file notices: in particular,
+wan/modules/causal_model.py and causal_model_latentmem.py carry
+CC-BY-NC-SA-4.0 notices. Those terms must also be observed.
+License text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+The AOT extraction's license is retained at utils/AOT_LICENSE.
+Downloaded model weights retain their respective provider's terms.
+
+Model weights are downloaded separately from their providers.
+assets/framework.png is Figure 2 from the POT-RAG paper.

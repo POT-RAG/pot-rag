@@ -1,0 +1,23 @@
+# Versions recorded from the Linux inference environment (Python 3.10.22).
+# Install torch/torchvision from the CUDA 12.8 wheel index before this file.
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.2.6
+diffusers==0.31.0
+transformers==5.20.2
+tokenizers==0.23.3
+accelerate==1.15.0
+peft==0.21.2
+omegaconf==2.4.0
+PyYAML==6.0.3
+einops==0.8.2
+av==13.1.0
+Pillow==12.3.0
+easydict==1.13
+ftfy==6.3.1
+sentencepiece==0.2.2
+tqdm==4.70.1
+imageio==2.38.0
+huggingface_hub==2.3.0
+regex==2026.9.29
+safetensors==0.8.0
